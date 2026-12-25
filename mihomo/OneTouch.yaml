@@ -215,6 +215,8 @@ rules:
   - RULE-SET,Apple,Apple
   - RULE-SET,Download,直接连接
   # IP规则
+  
+  - RULE-SET,DiscordIP,Discord,no-resolve
   - RULE-SET,AiIP,Gemini,no-resolve
   - RULE-SET,GoogleIP,Google,no-resolve
   - RULE-SET,PrivateIP,直接连接,no-resolve
@@ -273,6 +275,7 @@ rule-providers:
   Download:       {<<: *BehaviorDN, url: https://github.com/666OS/rules/raw/release/mihomo/domain/Download.mrs}
   
   # IP规则
+  DiscordIP:      {<<: *BehaviorIP, url: https://raw.githubusercontent.com/Touch-ID/Sunlight/refs/heads/main/rule/geoip/Discord.list}
   AiIP:           {<<: *BehaviorIP, url: https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geoip/ai.mrs}  
   GoogleIP:       {<<: *BehaviorIP, url: https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geoip/google.mrs}  
   TelegramIP:     {<<: *BehaviorIP, url: https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geoip/telegram.mrs}  
