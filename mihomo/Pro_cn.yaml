@@ -54,7 +54,7 @@ bind-address: '*'
 find-process-mode: 'always'
 keep-alive-interval: 15
 keep-alive-idle: 600
-authentication: [mihomo:yyds666]
+authentication: [mihomo:sunlight]
 skip-auth-prefixes: [127.0.0.1/8, '::1/128']
 experimental: {quic-go-disable-gso: true}
 
@@ -63,7 +63,7 @@ external-ui-url: https://github.com/Zephyruso/zashboard/releases/latest/download
 external-ui-name: zashboard
 external-ui: ui
 external-controller: 127.0.0.1:9090
-secret: yyds666
+secret: sunlight
 profile: {store-selected: true, store-fake-ip: true}
 
 # 流量嗅探
