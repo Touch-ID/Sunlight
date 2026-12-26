@@ -216,7 +216,7 @@ rules:
   - RULE-SET,Download,直接连接
   # IP规则
   
-  - RULE-SET,DiscordIP,Discord,no-resolve
+  # - RULE-SET,DiscordIP,Discord,no-resolve
   - RULE-SET,AiIP,Gemini,no-resolve
   - RULE-SET,GoogleIP,Google,no-resolve
   - RULE-SET,PrivateIP,直接连接,no-resolve
