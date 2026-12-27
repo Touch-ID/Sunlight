@@ -38,7 +38,7 @@ proxy-providers:
   # Primary: {<<: *base-provider, url: 'YOUR_PRIMARY_URL', override: {additional-prefix: '[P] '}}
   # Backup:   {<<: *base-provider, url: 'YOUR_BACKUP_URL',  override: {additional-prefix: '[B] '}}
 
-# 自定义代理节点
+# ==================== 自定义代理节点 ====================
 proxies:
   # - name: "ss1"
   #   type: ss
